@@ -1,0 +1,8 @@
+{
+  "name": "Sesli CV Oluşturucu",
+  "description": "Sesli komutlarla adım adım profesyonel CV oluşturmanızı sağlayan mobil uyumlu web uygulaması.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
